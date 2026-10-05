@@ -73,9 +73,9 @@ It won the PLYO Lab Hackathon (2025) and was built by a team of three in under 4
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/areebfazli/football_prediction"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-football_prediction-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-football_prediction-light.svg" /><img src="./assets/card-football_prediction-light.svg" width="100%" alt="football_prediction: Player performance predictor. TensorFlow, scikit-learn, Streamlit" /></picture></a>
+<a href="https://github.com/areebfazli/job_liveliness_investigator"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-job_liveliness_investigator-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-job_liveliness_investigator-light.svg" /><img src="./assets/card-job_liveliness_investigator-light.svg" width="100%" alt="job_liveliness_investigator: Evidence-backed job liveness checker. Python, FastAPI, Typer, httpx" /></picture></a>
 
-A Streamlit app that predicts a player's next-season goals and assists. It compares hand-implemented linear regression (normal equation and gradient descent) with tuned neural networks.
+A CLI and API that takes a job-posting link and checks its Greenhouse, Ashby or Lever board (or the page's JSON-LD), repost history and company news for dated evidence. Fixed rules, not an LLM, turn that evidence into `apply_now`, `quick_apply`, `wait` or `skip`, and every reason cites its source.
 
 </td>
 </tr>
