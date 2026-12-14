@@ -23,7 +23,7 @@ I'm an ML/AI engineer specialising in **RAG, retrieval, LLM orchestration and AI
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/about-timeline-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/about-timeline-light.svg" />
-  <img src="./assets/about-timeline-light.svg" width="100%" alt="2024–2026: MSc in Intelligent Interactive Systems, Pompeu Fabra University. My thesis built a neuro-symbolic LLM workflow that turns a chess engine's reasoning into grounded natural-language explanations. 2025: Winner, PLYO Lab Hackathon, Barcelona. 2023–2024: Backend Developer, SigmaX Marketing. I shipped client web apps in Django, Flask and Node.js with React front ends. 2021–2022: Geospatial Data Science Intern, Aligarh Muslim University." />
+  <img src="./assets/about-timeline-light.svg" width="100%" alt="2024–2026: MSc in Intelligent Interactive Systems, Pompeu Fabra University. My thesis built a neuro-symbolic LLM workflow that turns a chess engine's reasoning into grounded natural-language explanations. 2025: Winner, PLYO Lab Hackathon, Barcelona. 2022–2024: Backend Developer, SigmaX Marketing. I shipped client web apps in Django, Flask and Node.js with React front ends. 2021–2022: Geospatial Data Science Intern, Aligarh Muslim University." />
 </picture>
 
 <a href="https://doi.org/10.1007/978-981-96-7963-8_10"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/about-publication-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/about-publication-light.svg" /><img src="./assets/about-publication-light.svg" width="100%" alt="Publication: Co-author of a Springer chapter on AI and geospatial techniques for waste management (DOI)" /></picture></a>
